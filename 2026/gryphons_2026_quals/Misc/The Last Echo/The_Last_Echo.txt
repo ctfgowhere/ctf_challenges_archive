@@ -1,0 +1,39 @@
+The Last Echo
+Category: Miscellaneous
+Difficulty: Medium–Hard
+Flag format: gctf26{...}
+A damaged voice recorder was recovered from an abandoned underground station.
+Most of the recording was corrupted. After running the audio through recovery software, investigators noticed that the same word appeared repeatedly:
+echo
+The recorder manual states:
+A valid echo is always written in lowercase and ends with exactly one . or !. Anything else is corrupted noise.
+Unfortunately, the recovered echoes are no longer in their original order.
+Can you figure out what message was left behind?
+Recovered Transcript
+noise static
+ECHO. q7Lm2
+echo? n4vKp8s
+echo! rZ3ac
+echo. 0eMOkIUpkDyr7O
+echo. tWZkSB
+echo! 6PDjqipVJIqVLB5L3
+echo!! A3x9LmQ2
+echo! 43xKmTecQoh
+echo! MeyyMDHqJ38aRUhR4I5
+ECHO! b7K2pQ9vXm
+echo. goCL
+echo. rzxoiGFfWd3hjOkYRB
+echo. dzren68K4TunPFz4
+echo. 0Xsf2o3gyrDO
+echo! wMqZcUDI3
+echo! SJoRu1XXdo0cZur
+echo. {vgfygw2
+echo. ch7yfJs1ON
+Echo. mY2cQ
+echo! 1xkxwnQrS7RP_
+echo... zP8w4nR5k
+echo! vrjn9Wf
+echo. }WrXPvhsBkDa9U4UqGWl
+
+Hint 1: Sort the valid lines by the length of the word after echo, from shortest to longest.
+Hint 2: For echo. take the first character. For echo! take the last character. 

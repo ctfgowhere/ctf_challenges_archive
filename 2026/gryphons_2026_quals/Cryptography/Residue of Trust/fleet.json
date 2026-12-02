@@ -1,0 +1,869 @@
+{
+  "schema": "residue-of-trust/fleet-v1",
+  "rsa_bits": 512,
+  "unknown_cycle_bits": 18,
+  "diagnostic_page_bound": "0x883af306ce5",
+  "diagnostic_shards_required": 6,
+  "devices": [
+    {
+      "serial": "ROT-26-0700",
+      "n": "0xa1adab95c318d166dffc286129800d97d71e2186d7e025bf105516844876bac04d4c13045a419c35fc0aa6c5fa50a26c8b4698a9832645f0dc2557256dcbce3f",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1009,
+          "residue": 703
+        },
+        {
+          "modulus": 1039,
+          "residue": 549
+        },
+        {
+          "modulus": 1033,
+          "residue": 254
+        },
+        {
+          "modulus": 1031,
+          "residue": 888
+        },
+        {
+          "modulus": 1013,
+          "residue": 235
+        },
+        {
+          "modulus": 1049,
+          "residue": 290
+        },
+        {
+          "modulus": 1051,
+          "residue": 57
+        },
+        {
+          "modulus": 1021,
+          "residue": 700
+        },
+        {
+          "modulus": 1019,
+          "residue": 723
+        }
+      ]
+    },
+    {
+      "serial": "ROT-26-0701",
+      "n": "0x9b8a1f41185043fcf43b5122f29d433e31cbdfd46aeb95e8f1809be0dacbb0f6a01e3a8eee3a1091edf94209a598942c4d06dfb44fde4f0e7c23a27d965851db",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1019,
+          "residue": 637
+        },
+        {
+          "modulus": 1033,
+          "residue": 893
+        },
+        {
+          "modulus": 1039,
+          "residue": 189
+        },
+        {
+          "modulus": 1013,
+          "residue": 902
+        },
+        {
+          "modulus": 1009,
+          "residue": 67
+        },
+        {
+          "modulus": 1031,
+          "residue": 473
+        },
+        {
+          "modulus": 1049,
+          "residue": 670
+        },
+        {
+          "modulus": 1021,
+          "residue": 348
+        },
+        {
+          "modulus": 1051,
+          "residue": 300
+        }
+      ]
+    },
+    {
+      "serial": "ROT-26-0702",
+      "n": "0xd0d97e9925e0a207541b97995f3407a65d9b462712d0754cb4a32ca49248a709d889229ad086f526b2cdcf4322c00deeb064b30466347e87a08c22f81735ea43",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1049,
+          "residue": 282
+        },
+        {
+          "modulus": 1051,
+          "residue": 58
+        },
+        {
+          "modulus": 1031,
+          "residue": 761
+        },
+        {
+          "modulus": 1021,
+          "residue": 1016
+        },
+        {
+          "modulus": 1019,
+          "residue": 268
+        },
+        {
+          "modulus": 1009,
+          "residue": 609
+        },
+        {
+          "modulus": 1039,
+          "residue": 920
+        },
+        {
+          "modulus": 1013,
+          "residue": 218
+        },
+        {
+          "modulus": 1033,
+          "residue": 785
+        }
+      ]
+    },
+    {
+      "serial": "ROT-26-0703",
+      "n": "0x8c8a0e740e4240e07ce954a8b0bceef6ac5a808dc6374d6d4ba65767ee8e493a17d997709822b8fc0bf4ef16158aca4dededde2bb41299a17376ad1cf2727d57",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1019,
+          "residue": 288
+        },
+        {
+          "modulus": 1021,
+          "residue": 913
+        },
+        {
+          "modulus": 1051,
+          "residue": 814
+        },
+        {
+          "modulus": 1033,
+          "residue": 40
+        },
+        {
+          "modulus": 1031,
+          "residue": 281
+        },
+        {
+          "modulus": 1039,
+          "residue": 878
+        },
+        {
+          "modulus": 1013,
+          "residue": 882
+        },
+        {
+          "modulus": 1009,
+          "residue": 61
+        },
+        {
+          "modulus": 1049,
+          "residue": 671
+        }
+      ]
+    },
+    {
+      "serial": "ROT-26-0704",
+      "n": "0xbea4b0982007ca624c76a47c66eee051777ac1702c785181f8c4fb813d48871b47fbdcf97a421a14491715a67772a9511c7df38395e33f473824780254fa6c4d",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1013,
+          "residue": 960
+        },
+        {
+          "modulus": 1019,
+          "residue": 160
+        },
+        {
+          "modulus": 1031,
+          "residue": 226
+        },
+        {
+          "modulus": 1049,
+          "residue": 867
+        },
+        {
+          "modulus": 1051,
+          "residue": 356
+        },
+        {
+          "modulus": 1021,
+          "residue": 660
+        },
+        {
+          "modulus": 1009,
+          "residue": 465
+        },
+        {
+          "modulus": 1033,
+          "residue": 990
+        },
+        {
+          "modulus": 1039,
+          "residue": 1015
+        }
+      ]
+    },
+    {
+      "serial": "ROT-26-0791",
+      "n": "0xe4d1ba462c313e611fd69555e775ae286b25e8748fe596bae162f01da03305d1bd817ae697c794f27dd1393988155a015edb99df937001ec6a75ee2dbdd769c1",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1033,
+          "residue": 683
+        },
+        {
+          "modulus": 1019,
+          "residue": 803
+        },
+        {
+          "modulus": 1051,
+          "residue": 631
+        },
+        {
+          "modulus": 1021,
+          "residue": 915
+        },
+        {
+          "modulus": 1009,
+          "residue": 13
+        },
+        {
+          "modulus": 1031,
+          "residue": 57
+        },
+        {
+          "modulus": 1049,
+          "residue": 85
+        },
+        {
+          "modulus": 1039,
+          "residue": 255
+        },
+        {
+          "modulus": 1013,
+          "residue": 593
+        }
+      ]
+    },
+    {
+      "serial": "ROT-26-0705",
+      "n": "0xbfb7fd1e68c8a27fa6d0d5e79f51cfc1e6b0f41edd787062e56eb436333e5b292dcae95d1595f8850a07fa0a47146f72a2252f2812b091fbc23e77b22e93c033",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1009,
+          "residue": 302
+        },
+        {
+          "modulus": 1051,
+          "residue": 735
+        },
+        {
+          "modulus": 1039,
+          "residue": 607
+        },
+        {
+          "modulus": 1033,
+          "residue": 500
+        },
+        {
+          "modulus": 1031,
+          "residue": 730
+        },
+        {
+          "modulus": 1021,
+          "residue": 643
+        },
+        {
+          "modulus": 1013,
+          "residue": 302
+        },
+        {
+          "modulus": 1049,
+          "residue": 537
+        },
+        {
+          "modulus": 1019,
+          "residue": 39
+        }
+      ]
+    },
+    {
+      "serial": "ROT-26-0719",
+      "n": "0x974691d14f7c3a90d980e19a52990f4e68bf7eab4ae003be4c2aea3b2869dae219871786b97874dff2f7de1c2a7ad27f4056a146ecfa04fbef6bba4f9fbcc54f",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1013,
+          "residue": 180
+        },
+        {
+          "modulus": 1039,
+          "residue": 441
+        },
+        {
+          "modulus": 1051,
+          "residue": 168
+        },
+        {
+          "modulus": 1031,
+          "residue": 469
+        },
+        {
+          "modulus": 1033,
+          "residue": 532
+        },
+        {
+          "modulus": 1049,
+          "residue": 867
+        },
+        {
+          "modulus": 1021,
+          "residue": 490
+        },
+        {
+          "modulus": 1009,
+          "residue": 133
+        },
+        {
+          "modulus": 1019,
+          "residue": 842
+        }
+      ]
+    },
+    {
+      "serial": "ROT-26-0706",
+      "n": "0xa7db86e890f1ef325e7fbb71c2561ee635b17d7e1e4b7d77b45baef3c9ea7c83ca250a10945a4b96d02163394cd16226eb80f442448bb2337b81460736a6d943",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1033,
+          "residue": 209
+        },
+        {
+          "modulus": 1051,
+          "residue": 620
+        },
+        {
+          "modulus": 1049,
+          "residue": 961
+        },
+        {
+          "modulus": 1013,
+          "residue": 504
+        },
+        {
+          "modulus": 1021,
+          "residue": 783
+        },
+        {
+          "modulus": 1031,
+          "residue": 97
+        },
+        {
+          "modulus": 1009,
+          "residue": 996
+        },
+        {
+          "modulus": 1039,
+          "residue": 742
+        },
+        {
+          "modulus": 1019,
+          "residue": 634
+        }
+      ]
+    },
+    {
+      "serial": "ROT-26-0707",
+      "n": "0xaf4fe9756edf5dabdd18aa3cc1d34976c4da08325e34352fbf5d9c413ec8531e3223c35630d7b5f65461b676214619c686d7d5f0cd66235776c76de5e16b8cfb",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1031,
+          "residue": 306
+        },
+        {
+          "modulus": 1051,
+          "residue": 300
+        },
+        {
+          "modulus": 1009,
+          "residue": 1003
+        },
+        {
+          "modulus": 1021,
+          "residue": 973
+        },
+        {
+          "modulus": 1019,
+          "residue": 334
+        },
+        {
+          "modulus": 1013,
+          "residue": 735
+        },
+        {
+          "modulus": 1049,
+          "residue": 1031
+        },
+        {
+          "modulus": 1033,
+          "residue": 990
+        },
+        {
+          "modulus": 1039,
+          "residue": 462
+        }
+      ]
+    },
+    {
+      "serial": "ROT-26-0708",
+      "n": "0xadb469bfd54f26a664349107931f567ea467c234d69a359ec541b8d5b56b79f397c1c68f1de71cf16bb2d5ceafac4b1aec014da5f700692a74e81240c04c06a3",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1009,
+          "residue": 487
+        },
+        {
+          "modulus": 1013,
+          "residue": 468
+        },
+        {
+          "modulus": 1051,
+          "residue": 63
+        },
+        {
+          "modulus": 1049,
+          "residue": 7
+        },
+        {
+          "modulus": 1039,
+          "residue": 795
+        },
+        {
+          "modulus": 1031,
+          "residue": 314
+        },
+        {
+          "modulus": 1033,
+          "residue": 135
+        },
+        {
+          "modulus": 1021,
+          "residue": 164
+        },
+        {
+          "modulus": 1019,
+          "residue": 253
+        }
+      ]
+    },
+    {
+      "serial": "ROT-26-0709",
+      "n": "0x9f7a2608c891b1472b07540d32328e786c3400f0c42caf9f289beb884d2b4d63fc6475b405f2f0a116e8a35fe600a036c46120cd8c7bf739b521019631dccc87",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1021,
+          "residue": 908
+        },
+        {
+          "modulus": 1009,
+          "residue": 581
+        },
+        {
+          "modulus": 1033,
+          "residue": 625
+        },
+        {
+          "modulus": 1039,
+          "residue": 962
+        },
+        {
+          "modulus": 1013,
+          "residue": 992
+        },
+        {
+          "modulus": 1049,
+          "residue": 285
+        },
+        {
+          "modulus": 1051,
+          "residue": 523
+        },
+        {
+          "modulus": 1031,
+          "residue": 588
+        },
+        {
+          "modulus": 1019,
+          "residue": 161
+        }
+      ]
+    },
+    {
+      "serial": "ROT-26-0710",
+      "n": "0x97e1ef449f8861c6d6321623b02daa4afeea92d6993549c01e7adaf57c35c4bd440dc0fbd311fc94fe91d9188aa765a17be7ca8c999ff580efc74e6efff60bab",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1049,
+          "residue": 369
+        },
+        {
+          "modulus": 1033,
+          "residue": 464
+        },
+        {
+          "modulus": 1051,
+          "residue": 962
+        },
+        {
+          "modulus": 1009,
+          "residue": 277
+        },
+        {
+          "modulus": 1019,
+          "residue": 700
+        },
+        {
+          "modulus": 1013,
+          "residue": 33
+        },
+        {
+          "modulus": 1021,
+          "residue": 70
+        },
+        {
+          "modulus": 1039,
+          "residue": 645
+        },
+        {
+          "modulus": 1031,
+          "residue": 740
+        }
+      ]
+    },
+    {
+      "serial": "ROT-26-0711",
+      "n": "0xb58a7fe3eef1ed29441dcbbb7cd0d758519557a46a47c99472d8fbe6fdb3e045d83d7910bad36513fefe46b9b2f773e98aaad7d808f1ba50339a6d13cdac436f",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1031,
+          "residue": 126
+        },
+        {
+          "modulus": 1019,
+          "residue": 303
+        },
+        {
+          "modulus": 1051,
+          "residue": 392
+        },
+        {
+          "modulus": 1013,
+          "residue": 311
+        },
+        {
+          "modulus": 1039,
+          "residue": 1000
+        },
+        {
+          "modulus": 1009,
+          "residue": 422
+        },
+        {
+          "modulus": 1021,
+          "residue": 140
+        },
+        {
+          "modulus": 1033,
+          "residue": 901
+        },
+        {
+          "modulus": 1049,
+          "residue": 252
+        }
+      ]
+    },
+    {
+      "serial": "ROT-26-0712",
+      "n": "0xd04cc2b26eb364a76d2582290bde66c8f5e24e148eaf177df8ce479bc3a6431b5724fb2ee2b44abb2dd18bd72d147d9d258cebf9623cc47c193e4f155f5f8d77",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1021,
+          "residue": 132
+        },
+        {
+          "modulus": 1013,
+          "residue": 365
+        },
+        {
+          "modulus": 1031,
+          "residue": 200
+        },
+        {
+          "modulus": 1019,
+          "residue": 764
+        },
+        {
+          "modulus": 1049,
+          "residue": 10
+        },
+        {
+          "modulus": 1009,
+          "residue": 105
+        },
+        {
+          "modulus": 1039,
+          "residue": 69
+        },
+        {
+          "modulus": 1051,
+          "residue": 961
+        },
+        {
+          "modulus": 1033,
+          "residue": 648
+        }
+      ]
+    },
+    {
+      "serial": "ROT-26-0713",
+      "n": "0xa449cf0bcffdf571c668055c63b023f4f9877be1a25424c75baf4c2d63c09be6a886920df7d55fd2922df13ec2025cccf05774587d0022758673d925d5c072d5",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1039,
+          "residue": 376
+        },
+        {
+          "modulus": 1019,
+          "residue": 297
+        },
+        {
+          "modulus": 1021,
+          "residue": 521
+        },
+        {
+          "modulus": 1033,
+          "residue": 946
+        },
+        {
+          "modulus": 1051,
+          "residue": 625
+        },
+        {
+          "modulus": 1049,
+          "residue": 950
+        },
+        {
+          "modulus": 1031,
+          "residue": 216
+        },
+        {
+          "modulus": 1013,
+          "residue": 679
+        },
+        {
+          "modulus": 1009,
+          "residue": 649
+        }
+      ]
+    },
+    {
+      "serial": "ROT-26-0714",
+      "n": "0xc6539157b8007789a511013479a294a17581ff074ba1757f5925d8cebb55b8b70a69250a54432556fce977d7c9e5b04e771444370db9c9b1dae38a8b626d02c9",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1051,
+          "residue": 346
+        },
+        {
+          "modulus": 1021,
+          "residue": 158
+        },
+        {
+          "modulus": 1031,
+          "residue": 280
+        },
+        {
+          "modulus": 1033,
+          "residue": 474
+        },
+        {
+          "modulus": 1009,
+          "residue": 616
+        },
+        {
+          "modulus": 1039,
+          "residue": 162
+        },
+        {
+          "modulus": 1049,
+          "residue": 983
+        },
+        {
+          "modulus": 1013,
+          "residue": 42
+        },
+        {
+          "modulus": 1019,
+          "residue": 174
+        }
+      ]
+    },
+    {
+      "serial": "ROT-26-0715",
+      "n": "0xd0a711871f82700b4b592d7a9cb9ccfb39fef2e9b203ccecec4ed541d0ad9b59b9602de2ea44f94ad61511680d15d6440a4141b171acc7eac30883e29dd886d5",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1033,
+          "residue": 71
+        },
+        {
+          "modulus": 1039,
+          "residue": 68
+        },
+        {
+          "modulus": 1013,
+          "residue": 455
+        },
+        {
+          "modulus": 1019,
+          "residue": 617
+        },
+        {
+          "modulus": 1051,
+          "residue": 591
+        },
+        {
+          "modulus": 1031,
+          "residue": 722
+        },
+        {
+          "modulus": 1021,
+          "residue": 540
+        },
+        {
+          "modulus": 1009,
+          "residue": 147
+        },
+        {
+          "modulus": 1049,
+          "residue": 87
+        }
+      ]
+    },
+    {
+      "serial": "ROT-26-0716",
+      "n": "0xaca0fa5212effae48338bc1289478d0d4c8a194049fbd39245f0fe0c61d8a5f761e62199a251954083452c988c6fd22892e2900472802d0e69f0fb6afb0d8431",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1013,
+          "residue": 791
+        },
+        {
+          "modulus": 1049,
+          "residue": 400
+        },
+        {
+          "modulus": 1031,
+          "residue": 771
+        },
+        {
+          "modulus": 1019,
+          "residue": 107
+        },
+        {
+          "modulus": 1033,
+          "residue": 408
+        },
+        {
+          "modulus": 1009,
+          "residue": 237
+        },
+        {
+          "modulus": 1039,
+          "residue": 541
+        },
+        {
+          "modulus": 1021,
+          "residue": 265
+        },
+        {
+          "modulus": 1051,
+          "residue": 580
+        }
+      ]
+    },
+    {
+      "serial": "ROT-26-0717",
+      "n": "0x88e8ecb95288fa82054dc03e828b50c4b52baeb3c8d5d51e25e0b08c71b3cb9a5b9e702aec44d766b7cac8bb69457f051f84c370282eca7ca18b288173a4b1d7",
+      "e": 65537,
+      "diagnostic_shards": [
+        {
+          "modulus": 1009,
+          "residue": 67
+        },
+        {
+          "modulus": 1019,
+          "residue": 106
+        },
+        {
+          "modulus": 1051,
+          "residue": 408
+        },
+        {
+          "modulus": 1021,
+          "residue": 787
+        },
+        {
+          "modulus": 1049,
+          "residue": 893
+        },
+        {
+          "modulus": 1039,
+          "residue": 379
+        },
+        {
+          "modulus": 1033,
+          "residue": 951
+        },
+        {
+          "modulus": 1013,
+          "residue": 960
+        },
+        {
+          "modulus": 1031,
+          "residue": 283
+        }
+      ]
+    }
+  ]
+}

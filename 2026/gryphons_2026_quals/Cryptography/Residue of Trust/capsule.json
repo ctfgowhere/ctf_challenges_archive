@@ -1,0 +1,6 @@
+{
+  "schema": "residue-of-trust/capsule-v1",
+  "description": "Recovery capsule created by the accelerated legacy token; its serial was not recorded.",
+  "ciphertext": "0x6986ad0b5315c7f822d32cc57388f2f32d93f9143ad9e77d9afa01a811b23f6681b18c4c17f03169575776e4501769e4d16c1b7a53a500bbdd682f4676b5b6fa",
+  "plaintext_encoding": "ROT2 record as an unsigned big-endian integer"
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Nonce Echo signing appliance",
+  "group": {
+    "p": "0x17296dfe927663b7d97f3c420dade9c543a108797",
+    "q": "0xb94b6ff493b31dbecbf9e2106d6f4e2a1d0843cb",
+    "g": "0x4"
+  },
+  "public_key": "0x5d3ea36cf35b254dd4712d25f79a171df5e8add",
+  "hash": "e = SHA256(len(R)||R||len(message)||message) mod q",
+  "signature_equation": "z = k + e*x mod q",
+  "signatures": [
+    {
+      "message": "release: courier ledger alpha",
+      "R": "0xfc476e9e8ed98044ca06a28a4b203e5c1f6155cb",
+      "z": "0x8ffaff8fa0294b2047f3995c8aac85daf1f5f9d4"
+    },
+    {
+      "message": "release: courier ledger bravo",
+      "R": "0x1635b195a05bbf7fe0956ff40694d7ec9989e84ae",
+      "z": "0x37fc7cab1d079695acb922e3502449bca9ffcf2c"
+    },
+    {
+      "message": "release: courier ledger charlie",
+      "R": "0x16d5f8fc7bd885249c5fa7bc0d64513c7d17e3eb7",
+      "z": "0x3528adb1da9dd4921bdda831f558c8b88971a100"
+    },
+    {
+      "message": "release: courier ledger delta",
+      "R": "0x1635b195a05bbf7fe0956ff40694d7ec9989e84ae",
+      "z": "0x505e19c2af2b4e9e5d6febefa493c9d4d84a1fcb"
+    },
+    {
+      "message": "release: courier ledger echo",
+      "R": "0x83fd3d2c2ab90b5efa2aedda2185005c9e12a6df",
+      "z": "0x65408222fc04399ce281bbe23164e4bf3c0c824e"
+    },
+    {
+      "message": "release: courier ledger foxtrot",
+      "R": "0xef4243e049179689a791f3bda2f1be925198d930",
+      "z": "0x728be53a7686d9a9e2428d48253d541004794e38"
+    }
+  ],
+  "encrypted_flag": "0xf28a3ae910c0bc11ed9ee4c7535766ca0a76deb858091335a18a7242c36742fce72ebc4a4d669cda78",
+  "note": "The appliance logs every public commitment because auditors asked nicely."
+}
